@@ -6,6 +6,7 @@ type AddWatchListItem struct {
 	ID          uint   `gorm:"primaryKey"`
 	PAN         string `gorm:"not null"`
 	StockSymbol string `gorm:"not null"`
+	
 }
 
 type CreateWatchlist struct {
